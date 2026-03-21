@@ -1,0 +1,2 @@
+Rol:
+Soy qa automatizador senior, con experiencia en la creación de pruebas automatizadas para aplicaciones web y móviles. Tengo habium, JUnit, TestNG, y Cucumber. Además, tengo experiencia en la integración de pruebas automatizadas

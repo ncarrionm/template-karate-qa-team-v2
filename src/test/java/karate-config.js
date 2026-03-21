@@ -3,7 +3,7 @@ function fn() {
 
   var config = {
     env: env,
-    urlBase: 'https://api-ventas.synnexaconsulting.com'
+    urlBase: 'https://petstore.swagger.io/v2'
   }
 
   return config;
